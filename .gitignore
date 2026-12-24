@@ -1,0 +1,14 @@
+# Config & runtime files
+config.json
+config.json.tmp
+*.log
+
+# Build outputs (uploaded to GitHub Releases instead)
+AppTrigger.exe
+*.pdb
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
